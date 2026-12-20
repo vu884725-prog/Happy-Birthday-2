@@ -592,6 +592,14 @@
           grid-template-columns: repeat(3, 1fr);
         }
       }
+      /* Căn giữa ảnh cuối bị lẻ trên điện thoại */
+        @media (max-width: 699px) {
+          .wall .pol:last-child:nth-child(odd) {
+            grid-column: 1 / -1;
+            justify-self: center;
+            width: calc(50% - 8px);
+          }
+        }
       .pol {
         background: #fff;
         padding: 10px 10px 14px;
