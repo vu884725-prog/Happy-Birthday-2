@@ -853,7 +853,23 @@
       .gb:nth-child(3) {
         animation-delay: 0.8s;
       }
-
+      /* Thu nhỏ riêng cho màn hình điện thoại */
+      @media (max-width: 600px) {
+        .gifts {
+          gap: 14px; /* giảm khoảng cách giữa 3 hộp cho gọn */
+          margin-top: 56px; /* giảm khoảng trống phía trên */
+          flex-wrap: nowrap; /* giữ 3 hộp nằm đều trên 1 hàng ngang */
+        }
+        .gb {
+          width: 96px; /* thu nhỏ khung trắng vừa khít màn hình điện thoại */
+          height: 96px;
+          border-radius: 18px;
+        }
+        .gb img {
+          width: 118%; /* giảm độ tràn ngang của ảnh để không đè nhau */
+          max-height: 135px; /* giảm chiều cao ảnh nhô lên cho cân đối */
+        }
+      }
       @keyframes wb {
         0%,
         100% {
